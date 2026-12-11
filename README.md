@@ -1,2 +1,2 @@
-- 👋 Hi, I’m @Theretz
+👋 Hi, I’m @Theretz
 
